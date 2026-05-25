@@ -109,10 +109,15 @@ body.theme-luka .nav-container {
   justify-content: space-between;
 }
 
+body.theme-luka .nav-left {
+  display: flex;
+  gap: 24px;
+}
+
 body.theme-luka .nav-left a {
   color: var(--luka-text);
-  font-size: 18px;
-  font-weight: 600;
+  font-size: 16px;
+  font-weight: 500;
 }
 
 body.theme-luka .theme-toggle {
@@ -524,4 +529,51 @@ body.theme-luka strong {
   body.theme-luka .pub-content .periodical {
     font-size: 13px;
   }
+}
+
+body.theme-luka .notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+body.theme-luka .note-item {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--luka-border);
+}
+
+body.theme-luka .note-item:last-child {
+  border-bottom: none;
+}
+
+body.theme-luka .note-content {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+body.theme-luka .note-date {
+  font-size: 13px;
+  color: var(--luka-accent);
+  font-weight: 500;
+  white-space: nowrap;
+  min-width: 72px;
+}
+
+body.theme-luka .note-title {
+  font-size: 15px;
+  font-weight: 500;
+  flex: 1;
+  min-width: 200px;
+}
+
+body.theme-luka .note-tag {
+  font-size: 11px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--luka-border);
+  color: var(--luka-accent);
+  font-weight: 500;
+  white-space: nowrap;
 }
